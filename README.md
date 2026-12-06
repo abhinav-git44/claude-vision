@@ -6,7 +6,8 @@ Claude Vision is a proposed Claude feature that helps people decide *what* to bu
 
 > Concept prototype created by Abhinav Chaudhary for a product management assignment. Not an Anthropic product.
 
-- **Live prototype:** https://claude.ai/artifact/6CCWC1vdBujfHcmLZYXoZv
+- **Prototype on GitHub Pages (demo mode):** https://abhinav-git44.github.io/claude-vision/
+- **Prototype in Claude (live generation and building):** https://claude.ai/artifact/6CCWC1vdBujfHcmLZYXoZv
 - **Product brief (PDF):** [docs/Claude Vision - Product Brief.pdf](docs/Claude%20Vision%20-%20Product%20Brief.pdf)
 
 ## The problem
