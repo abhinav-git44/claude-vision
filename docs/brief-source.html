@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Claude Vision: Product Brief</title>
+<style>
+@page{size:A4;margin:16mm 17mm 16mm}
+:root{--mid:#013D5A;--lion:#FCF3E3;--cel:#BDD3CE;--herb:#708C69;--mari:#F4A258;--ac:#013D5A;--acs:#FCF3E3;--ink:#16252d;--mu:#4a5a61;--ln:#dfe6e3;--sf:#fff;--sf2:#FCF3E3;--good:#708C69}
+*{box-sizing:border-box}
+body{margin:0;font:10.6pt/1.5 Inter,"DejaVu Sans",sans-serif;color:var(--ink)}
+h1,h2,h3{font-family:"Inter Display",Inter,sans-serif;letter-spacing:-.015em;margin:0;line-height:1.15;color:var(--mid)}
+h2{font-size:17pt;margin:0 0 8px;display:flex;align-items:center;gap:10px}
+h2 .n{width:26px;height:26px;border-radius:50%;background:var(--mari);color:var(--mid);font-size:11pt;display:grid;place-items:center;flex:none}
+h3{font-size:11.5pt;margin:12px 0 4px}
+p{margin:0 0 7px}ul{margin:0 0 7px;padding-left:17px}li::marker{color:var(--herb)}li{margin-bottom:3px}
+.mu{color:var(--mu)}
+section{margin-top:16px}
+.pb{break-before:page}
+.avoid{break-inside:avoid}
+/* cover */
+.cover{background:var(--mid);color:var(--lion);border-radius:14px;padding:30px 30px 26px;margin-bottom:6px}
+.brand{display:flex;align-items:center;gap:12px}
+.cover h1{font-size:30pt;color:#fff}.cover h1,.cover b{color:#fff}
+.tag{font-size:12.5pt;color:var(--mari);margin-top:2px}
+.cover .lead{font-size:12pt;line-height:1.5;margin-top:18px;color:var(--lion);max-width:150mm}
+.meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:16px;font-size:9.5pt;color:var(--cel)}
+.meta a{color:var(--mari)}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:20px}
+.steps4 div{background:#0b4f70;border-radius:10px;padding:10px 11px;border-top:3px solid var(--mari)}.steps4 div:nth-child(2){border-top-color:var(--cel)}.steps4 div:nth-child(3){border-top-color:var(--herb)}.steps4 div:nth-child(4){border-top-color:var(--lion)}
+.steps4 b{display:block;color:#fff;font-size:10.5pt}.steps4 span{font-size:8.8pt;color:var(--cel);line-height:1.35;display:block;margin-top:2px}
+/* blocks */
+.callout{background:var(--lion);border-left:4px solid var(--mari);border-radius:8px;padding:10px 14px;margin:10px 0;font-size:11pt}
+.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:8px 0}
+.cards3>div,.cards2>div{background:color-mix(in srgb,var(--cel) 45%,#fff);border-top:3px solid var(--herb);border-radius:10px;padding:10px 12px}
+.cards3 b,.cards2 b{display:block;margin-bottom:3px;font-size:10.3pt}
+.cards3 span,.cards2 span{font-size:9.4pt;color:var(--mu);line-height:1.4;display:block}
+.cards2{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:8px 0}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:9.3pt}
+th,td{text-align:left;vertical-align:top;padding:4.5px 8px;border-bottom:1px solid var(--ln)}
+th{background:var(--mid);color:#fff;font-weight:600}
+tr{break-inside:avoid}tr:nth-child(even) td{background:var(--lion)}
+td:first-child{font-weight:600;width:28%;color:var(--mid)}
+.step{display:grid;grid-template-columns:34px 1fr;gap:4px 12px;padding:10px 0;border-top:1px solid var(--ln);break-inside:avoid}
+.step .k{width:30px;height:30px;border-radius:9px;background:var(--mid);color:#fff;display:grid;place-items:center;font-weight:700}
+.step h3{margin:3px 0 4px}
+.flow{display:flex;align-items:stretch;gap:0;margin:10px 0 4px}
+.flow div{flex:1;background:var(--cel);color:var(--mid);padding:8px 10px;font-size:9pt;text-align:center;position:relative;border-radius:8px;margin-right:12px}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-10px;top:50%;margin-top:-5px;border:5px solid transparent;border-left:7px solid var(--mari)}
+.flow div:last-child{margin-right:0}
+.flow b{display:block;font-size:9.6pt;color:var(--ink)}
+.foot{margin-top:14px;font-size:8.6pt;color:var(--mu);border-top:1px solid var(--ln);padding-top:8px}
+</style></head><body>
+
+<div class="cover">
+ <div class="brand"><svg width="44" height="44" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="8" fill="#F4A258"/><circle cx="8" cy="15" r="2.6" fill="#013D5A"/><g stroke="#013D5A" stroke-width="1.8" fill="none" stroke-linecap="round"><path d="M10 15C14 15 15 7 22 7"/><path d="M10 15C15 15 16 12 22 12"/><path d="M10 15C15 15 16 18 22 18"/><path d="M10 15C14 15 15 23 22 23"/></g><g fill="#013D5A"><circle cx="23" cy="7" r="1.7"/><circle cx="23" cy="12" r="1.7"/><circle cx="23" cy="18" r="1.7"/><circle cx="23" cy="23" r="1.7"/></g></svg>
+ <div><h1>Claude Vision</h1><div class="tag">Empower your building vision</div></div></div>
+ <p class="lead">A proposed Claude feature that helps people decide <b>what</b> to build before they build it. It turns "ask, get one answer, start building" into "explore genuinely different options, compare them honestly, decide with confidence, then build".</p>
+ <div class="steps4"><div><b>1 · Describe</b><span>The problem, in a sentence or by voice</span></div><div><b>2 · Compare</b><span>Four genuinely different solutions</span></div><div><b>3 · Decide</b><span>One honest recommendation</span></div><div><b>4 · Act</b><span>Claude starts building the choice</span></div></div>
+ <div class="meta"><span>Product brief · Abhinav Chaudhary</span><span>Prototype: <a href="https://claude.ai/artifact/6CCWC1vdBujfHcmLZYXoZv">claude.ai/artifact/6CCWC1vdBujfHcmLZYXoZv</a></span><span>Concept only; not an Anthropic product</span></div>
+</div>
+
+<section>
+<h2><span class="n">1</span>The problem</h2>
+<p>When people bring a problem to an AI assistant, they usually get one plausible answer and act on it. They rarely see the alternatives, the trade-offs or the risks of the path they are about to take. Weeks later, after spending time and money, many discover it was the wrong approach.</p>
+<div class="callout">AI has made building cheap. The expensive mistake is no longer building something badly; it is <b>choosing the wrong thing to build</b>.</div>
+<div class="cards3">
+ <div><b>Early convergence</b><span>The assistant commits to the first reasonable idea, and the user anchors on it.</span></div>
+ <div><b>No honest comparison</b><span>Options, when asked for, are not checked for real difference or measured against the user's own budget, time and skills.</span></div>
+ <div><b>A broken hand-off</b><span>Whatever thinking happened is lost when the user moves on to build, so context is re-typed or forgotten.</span></div>
+</div>
+<h3>Who feels it</h3>
+<p>Anyone with a problem that has more than one possible solution and where a wrong choice is costly: individuals making career or study decisions, small business owners and independent professionals with limited budgets and no team to debate options with, and teams deciding what to build next. The product is designed for all of them and would launch first with small business owners and independent professionals, who feel the cost of a wrong choice most directly.</p>
+<h3>Why existing options fall short</h3>
+<p>A user can ask a chat assistant for several options today, but the result is text. Nothing checks that the options are genuinely different, nothing scores them against the user's constraints, confidence is never separated from enthusiasm, and nothing carries the decision into the build.</p>
+</section>
+
+<section class="pb">
+<h2><span class="n">2</span>The solution</h2>
+<p><b>Claude Vision</b> is a guided, four-step experience inside Claude. It generates four fundamentally different ways to solve a problem, shows what each would look like in use, compares them against what matters to the user, recommends one with an honest level of confidence, and then starts building the chosen solution.</p>
+<div class="flow"><div><b>Describe</b>problem + optional context</div><div><b>Compare</b>4 solutions, scored</div><div><b>Decide</b>recommendation + cheap test</div><div><b>Act</b>Claude builds the first piece</div></div>
+<h3>Design principles</h3>
+<div class="cards2">
+ <div><b>Explore before committing</b><span>Diversity is enforced, not hoped for. The four solutions must differ in how they work, not just how they look.</span></div>
+ <div><b>Honest over confident</b><span>Every figure says where it came from. Confidence is shown separately from the score, and low confidence is stated plainly.</span></div>
+ <div><b>Simple by default, deep on request</b><span>The main path is four steps. Detailed scores, weights, what-if analysis and combinations sit behind "show more".</span></div>
+ <div><b>Continuity from decision to build</b><span>Everything the user said carries forward, so the build starts immediately with full context and nothing is re-typed.</span></div>
+</div>
+<h3>How it differs from asking in a normal chat</h3>
+<table>
+<tr><th>Capability</th><th>Normal chat reply</th><th>Claude Vision</th></tr>
+<tr><td>Different options</td><td>Requested by prompt; may be variations of one idea</td><td>Checked on six traits; near-duplicates replaced automatically</td></tr>
+<tr><td>Comparison</td><td>Prose, re-asked for every change</td><td>Scored against the user's goals and constraints; rescored instantly</td></tr>
+<tr><td>Seeing the result</td><td>Text descriptions</td><td>A picture and a preview of each solution in use</td></tr>
+<tr><td>Confidence</td><td>Implied by tone</td><td>Stated separately, with what would raise it</td></tr>
+<tr><td>Next step</td><td>User starts over in a new prompt</td><td>One click: Claude builds the chosen solution with full context</td></tr>
+<tr><td>Memory</td><td>Lost in the conversation</td><td>Saved history and a downloadable plan</td></tr>
+</table>
+</section>
+
+<section class="pb">
+<h2><span class="n">3</span>How it works: the user journey</h2>
+<div class="step"><span class="k">1</span><div><h3>Describe the problem</h3>
+<ul><li>The user writes the problem in a sentence or two, or presses <b>Speak</b> to dictate it.</li>
+<li><b>Attach documents</b> (PDF, Word, Excel, CSV, text) adds supporting material; files are read and summarised as context.</li>
+<li>"Add more context" is optional: what success looks like, background, budget, time and people available, skills, things that cannot be used, and business figures when relevant.</li>
+<li>Anything not provided is filled with a sensible default and clearly marked "assumed", so the user is never blocked by a form.</li></ul></div></div>
+<div class="step"><span class="k">2</span><div><h3>Compare four solutions</h3>
+<ul><li>Claude generates four fundamentally different approaches. Each card shows a picture of the solution in use, estimated cost, time to first results, why it could work and why it could fail.</li>
+<li><b>See it working</b> opens a preview of the solution; <b>Pick this</b> chooses it.</li>
+<li>A "What matters to you" panel lists goals Claude derived from the problem. The user can untick or reorder them and every score updates.</li>
+<li>An "At a glance" summary names the best overall fit, the biggest impact, the cheapest and the fastest. "Compare in detail" reveals the full scoring.</li></ul></div></div>
+<div class="step"><span class="k">3</span><div><h3>Decide</h3>
+<ul><li>Claude recommends one option in plain words: why it fits, its weakest point, and how confident the recommendation is, with what would raise that confidence.</li>
+<li>It lists what would change the recommendation and the cheapest test to run before committing. Marking that test as passed or failed updates scores and confidence.</li>
+<li>The user may pick any option, or combine parts of several; the combination is checked for conflicts and missing pieces before it is accepted.</li></ul></div></div>
+<div class="step"><span class="k">4</span><div><h3>Act</h3>
+<ul><li><b>Start building here</b> makes Claude begin immediately on the chosen solution, with no further questions.</li>
+<li>What it builds depends on the kind of problem: for a product, the first version screen by screen and the build tasks; for a business problem, the first ready-to-use materials and a week-one plan; for a personal goal, this week's plan and the first things to write or send.</li>
+<li>A schedule shows every part of the plan against the user's timeline. <b>Download everything</b> saves the full plan.</li></ul></div></div>
+</section>
+
+<section class="pb">
+<h2><span class="n">4</span>How it works: the engine underneath</h2>
+<p>Claude supplies the ideas and the estimates; the product supplies the structure, the checks and the arithmetic. This split keeps the experience consistent for any problem while the content stays specific to it.</p>
+<table>
+<thead><tr><th>Component</th><th>What it does</th></tr></thead>
+<tr><td>Structured generation</td><td>Claude returns four solutions in one fixed structure (how it works, parts with cost and time, risks, key assumption, cheapest test, preview), plus the problem type and the goals that define success. Incomplete answers are retried once.</td></tr>
+<tr><td>Diversity check</td><td>Each solution is classified on six traits: type of approach, who does the work, tools needed, how people experience it, cost pattern and time to results. Any pair sharing four or more traits is replaced automatically.</td></tr>
+<tr><td>Scoring</td><td>Seven criteria: impact on goals, doable with what you have, value for money, speed to results, lasting value, safety and fit with the top goal. Weights always total 100%; every score carries a written reason and its basis. Changing budget, time or people re-ranks every option instantly.</td></tr>
+<tr><td>Confidence</td><td>Calculated separately from the score, from the size of the lead over the next option, how complete the inputs are, whether the cheap test has run, and any unresolved high risks.</td></tr>
+<tr><td>Planning</td><td>Cost and time come from a real schedule, not a simple sum: team size sets how many parts run in parallel, dependent parts wait for what they need, shared tools are counted once, and integration and testing are added.</td></tr>
+<tr><td>Combination checks</td><td>Mixed solutions are checked for clashing parts, missing dependencies, shared tools, extra integration effort and fit with budget and timeline.</td></tr>
+<tr><td>Hand-off to build</td><td>The problem, goals, constraints, chosen solution, test and risks become one instruction, so Claude's first build uses the whole exploration. Every exploration is also saved to History.</td></tr>
+</table>
+<h3>Honesty labels</h3>
+<p>Every figure is tagged by origin: <b>from you</b>, <b>estimate</b>, <b>Claude's assumption</b> or <b>generated live</b>. Business figures are never invented; where a baseline is unknown, the plan says "not provided" and asks for it.</p>
+</section>
+
+<section class="avoid">
+<h2><span class="n">5</span>Prototype status</h2>
+<ul>
+<li>The full four-step journey is built and published as a working prototype, and runs on desktop, tablet and phone.</li>
+<li>Live generation, building and voice input work when the page is opened inside Claude. Outside Claude, the page says so and offers a prepared demonstration or a copyable request instead.</li>
+<li>Scores combine the user's inputs with Claude's estimates; they guide a decision rather than predict an outcome, which is why confidence is shown separately.</li>
+</ul>
+<div class="foot">Claude Vision is a concept prototype created by Abhinav Chaudhary for a product management assignment. It is not an Anthropic product. Cost and time figures produced by the prototype are estimates.</div>
+</section>
+</body></html>
